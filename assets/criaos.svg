@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="title">CriaOS • Duas edições da mesma ordem de serviço</title>
+<desc id="desc">Técnico e financeiro abrem a mesma versão. O técnico salva e recebe 200. A tentativa do financeiro com a versão anterior recebe 409. A edição do técnico permanece.</desc>
+<style>
+ .mono{font-family:Consolas,"Liberation Mono",monospace}
+ @keyframes sent{0%,7%{stroke-dashoffset:176}24%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:176}}
+ @keyframes reply{0%,20%{opacity:.46}26%,94%{opacity:1}100%{opacity:.46}}
+ @keyframes sent2{0%,34%{stroke-dashoffset:176}51%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:176}}
+ @keyframes reply2{0%,47%{opacity:.46}53%,94%{opacity:1}100%{opacity:.46}}
+ @keyframes end{0%,56%{opacity:.55}65%,95%{opacity:1}100%{opacity:.55}}
+ .send,.send2{stroke-dasharray:176 180;stroke-linecap:round;animation:sent 8s ease-in-out infinite}
+ .send2{animation-name:sent2}
+ .reply,.reply2,.end{animation:reply 8s ease-in-out infinite}
+ .reply2{animation-name:reply2}.end{animation-name:end}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="760" height="270" rx="18" fill="#0a191e"/>
+<path d="M26 65H734M26 202H734" stroke="#2b4449"/>
+<g font-size="23" font-weight="bold" fill="#f2f8f7">
+ <text x="30" y="43" class="mono" fill="#81f8b1">PATCH<tspan x="117" fill="#e3eeee">/service-orders/:id</tspan></text>
+ <text x="730" y="43" text-anchor="end" fill="#8aa4a9" font-size="19" class="mono">CriaOS</text>
+ <text x="30" y="115">Técnico</text><text x="30" y="171">Financeiro</text>
+</g>
+<g fill="#bed0d2" font-size="21">
+ <text x="196" y="115">Versão A</text><text x="196" y="171">Versão A</text>
+</g>
+<g stroke-width="4" fill="none">
+ <path d="M307 107h166m-166 56h166" stroke="#234149"/>
+ <path class="send" d="M307 107h166" stroke="#6de7a1"/>
+ <path class="send2" d="M307 163h166" stroke="#f8bf6e"/>
+ <path d="M463 98l10 9-10 9" stroke="#6de7a1" stroke-linejoin="round"/>
+ <path d="M463 154l10 9-10 9" stroke="#f8bf6e" stroke-linejoin="round"/>
+</g>
+<g class="mono" font-size="22" font-weight="bold" text-anchor="middle">
+ <g class="reply"><rect x="504" y="86" width="226" height="42" rx="9" fill="#10372b"/><text x="617" y="114" fill="#82fab6">200 OK</text></g>
+ <g class="reply2"><rect x="504" y="142" width="226" height="42" rx="9" fill="#3c2b1e"/><text x="617" y="170" fill="#ffcb86">409 Conflict</text></g>
+</g>
+<g class="end">
+ <path d="M33 235l7 7 15-17" fill="none" stroke="#83f8ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+ <text x="75" y="243" font-size="23" fill="#e2f5ed">A versão B, salva pelo técnico, permanece no banco.</text>
+</g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="48" viewBox="0 0 138 48" font-family="Arial,Liberation Sans,sans-serif" role="img" aria-label="MongoDB">
+<title>MongoDB</title><rect x="2.5" y="2.5" width="133" height="43" rx="10" fill="#101d22" stroke="#314249"/>
+<g transform="translate(25 24)" color="#66df96"><path d="M0 -16C-2 -11 -16 0 0 14C15 0 4 -9 0 -16" fill="currentColor"/><path d="M0 -11V14C13 2 4 -8 0 -11" fill="#23a861"/><path d="M0 -7V16" stroke="#b5f9c2" stroke-width="1.3"/></g>
+<text x="46" y="29.6" font-size="16.5" font-weight="bold" letter-spacing="-.4" fill="#f1f7f7">MongoDB</text>
+</svg>

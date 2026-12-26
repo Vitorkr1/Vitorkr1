@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="48" viewBox="0 0 138 48" font-family="Arial,Liberation Sans,sans-serif" role="img" aria-label="Node.js">
+<title>Node.js</title><rect x="2.5" y="2.5" width="133" height="43" rx="10" fill="#10291f" stroke="#387f55"/>
+<g transform="translate(25 24)" color="#8af0a3"><path d="M0 -14 12 -7V7L0 14 -12 7V-7Z" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" fill="none"/><text y="4.6" fill="currentColor" font-size="12.5" letter-spacing="-.6" text-anchor="middle" font-weight="bold">JS</text></g>
+<text x="46" y="29.6" font-size="16.5" font-weight="bold" letter-spacing="-.4" fill="#8af0a3">Node.js</text>
+</svg>
