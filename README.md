@@ -9,20 +9,29 @@
   <a href="https://www.instagram.com/_vitorkr/"><strong>Instagram ↗</strong></a>
 </p>
 
-Sou **Vitor Guilherme**. Desenvolvo APIs com **Node.js e Express** e busco um **estágio em backend**. Estudo Engenharia de Software e Análise e Desenvolvimento de Sistemas.
+Sou **Vitor Guilherme** e busco um **estágio em backend**. Meu foco é desenvolver APIs REST com **Node.js e Express**. Também uso **Java** no app Android do CriaOS.
+
+Curso Engenharia de Software e Análise e Desenvolvimento de Sistemas.
 
 <p align="center">
   <img src="./assets/stack-node.svg" width="120" alt="Node.js">
   <img src="./assets/stack-express.svg" width="120" alt="Express">
   <img src="./assets/stack-javascript.svg" width="120" alt="JavaScript">
+  <img src="./assets/stack-java.svg" width="120" alt="Java">
+  <br>
   <img src="./assets/stack-mysql.svg" width="120" alt="MySQL">
   <img src="./assets/stack-mongodb.svg" width="120" alt="MongoDB">
   <img src="./assets/stack-react.svg" width="120" alt="React">
+  <img src="./assets/stack-typescript.svg" width="120" alt="TypeScript">
 </p>
 
 ## [CriaOS](https://github.com/Vitorkr1/finpilot-ai) · Gestão de ordens de serviço
 
-O técnico e o financeiro abrem a mesma ordem de serviço. O técnico registra o trabalho e salva. **Como evitar que o financeiro apague essa atualização ao salvar a tela antiga?**
+Desenvolvi o CriaOS para equipes de instalação e manutenção acompanharem ordens de serviço, orçamentos e estoque.
+
+### Backend em Node.js · Edições simultâneas
+
+O técnico e o financeiro abrem a mesma ordem de serviço. O técnico salva uma atualização primeiro. **O que acontece se o financeiro tentar salvar a versão antiga?**
 
 A API verifica se a ordem mudou desde que a pessoa abriu a tela. Se a versão estiver desatualizada, devolve **`409 Conflict`** e preserva a alteração mais recente. Esse mecanismo se chama **controle de concorrência otimista**.
 
@@ -46,7 +55,11 @@ O teste simula os dois cenários e consulta a ordem novamente para confirmar que
 
 Também usei **transações no MongoDB** na conversão de orçamentos em ordens de serviço. Assim, se uma etapa falhar, o sistema desfaz as alterações da operação.
 
-`Node.js` `Express` `MongoDB` `Mongoose` `React` `TypeScript`
+### Android em Java · Qualidade da localização
+
+No app do CriaOS, uma leitura de rede pode colocar um técnico na rua ao lado. Para evitar esse salto no mapa, o app dá prioridade ao GPS nos primeiros **10 segundos** após a leitura. Também descarta posições com mais de **30 segundos** ou margem de erro superior a **50 metros**.
+
+[Ver a lógica em Java](https://github.com/Vitorkr1/finpilot-ai/blob/main/android/app/src/main/java/com/criatech/criaos/rotas/PositionQuality.java#L3-L40) · [Ver os testes com JUnit](https://github.com/Vitorkr1/finpilot-ai/blob/main/android/app/src/test/java/com/criatech/criaos/rotas/PositionQualityTest.java#L8-L38)
 
 ## Outras APIs em Node.js
 
@@ -75,11 +88,12 @@ GET /objetos/busca/chave
 | Área | O que uso nos projetos |
 | --- | --- |
 | **Backend** | **Node.js**, JavaScript, Express, APIs REST, JWT e Zod |
+| **Android** | **Java**, Android SDK e JUnit |
 | **Dados** | MySQL, PostgreSQL, MongoDB, mysql2 e Mongoose |
 | **Frontend** | HTML, CSS, React, TypeScript, Tailwind CSS e Vite |
 | **Testes** | Jest, `node:test` e Postman |
 | **Ambiente** | Git, GitHub, VS Code, Ubuntu e Render |
 
-Também estudo **Java**. Em **Node.js**, estou me aprofundando em testes de integração, tratamento de erros e autenticação de APIs.
+Meu foco de estudo em **Node.js** é testar a integração entre a API e o banco, tratar erros e autenticar usuários.
 
 [Conheça meus outros projetos ↗](https://portifolio-vitor-dev.online/) · [Vamos conversar no LinkedIn ↗](https://www.linkedin.com/in/vitor-devfc/)
