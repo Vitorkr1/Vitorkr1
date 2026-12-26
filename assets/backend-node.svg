@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Vitor Guilherme • Desenvolvedor backend em Node.js</title>
+<desc id="desc">Uma requisição GET à API de serviços técnicos filtra os serviços pendentes. Pulsos percorrem as conexões de um servidor em camadas com as iniciais JS.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#081218"/><stop offset=".5" stop-color="#081619"/><stop offset="1" stop-color="#081b1b"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#0f8e62" stop-opacity=".52"/><stop offset="1" stop-color="#075441" stop-opacity="0"/></radialGradient>
+ <linearGradient id="stone" x2=".9" y2=".7"><stop stop-color="#166451"/><stop offset=".58" stop-color="#144338"/><stop offset="1" stop-color="#0c2b2b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#144b41"/><stop offset=".47" stop-color="#0a211f"/><stop offset=".5" stop-color="#1c5647"/><stop offset=".55" stop-color="#164237"/><stop offset="1" stop-color="#0d2a28"/></linearGradient>
+ <linearGradient id="glass"><stop stop-color="#4adf94"/><stop offset=".46" stop-color="#05845a"/><stop offset=".5" stop-color="#63ebb0"/><stop offset=".56" stop-color="#23b281"/><stop offset="1" stop-color="#116a53"/></linearGradient>
+ <linearGradient id="mint" x1=".12" x2=".86" y2=".88"><stop stop-color="#dcffb3"/><stop offset=".46" stop-color="#7bfca8"/><stop offset="1" stop-color="#35e5ae"/></linearGradient>
+ <linearGradient id="fade"><stop offset=".44"/><stop offset=".75" stop-color="white"/></linearGradient>
+ <mask id="mask"><rect width="1200" height="350" fill="url(#fade)"/></mask>
+ <filter id="light" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+ <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+ <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L48 28M0 28L48 0" stroke="#84fdbc" opacity=".08" stroke-width=".8"/><circle r="1.5" cx="24" cy="14" fill="#7afbc1" opacity=".29"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="350" rx="22"/></clipPath>
+</defs>
+<style>
+ .sans{font-family:Arial,"Liberation Sans",sans-serif}
+ .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+ @keyframes lift{0%,100%{transform:translateY(3px)}50%{transform:translateY(-9px)}}
+ @keyframes float{0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+ @keyframes packet{0%{stroke-dashoffset:55;opacity:0}15%,75%{opacity:.95}90%,100%{stroke-dashoffset:-380;opacity:0}}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ @keyframes result{0%,8%{opacity:.22;transform:translateX(-6px)}18%,89%{opacity:1;transform:translateX(0)}99%,100%{opacity:.22;transform:translateX(-6px)}}
+ @keyframes transmit{0%{stroke-dashoffset:480;opacity:0}9%{opacity:1}23%,100%{stroke-dashoffset:0;opacity:0}}
+ .l0{animation:lift 5s ease-in-out infinite}.l1{animation:float 5s ease-in-out infinite}
+ .packet{animation:packet 4s linear infinite;stroke-dasharray:35 480}
+ .led{animation:pulse 2.5s ease-in-out infinite}
+ .result{animation:result 5s ease-in-out infinite}
+ .scan{animation:transmit 5s linear infinite;stroke-dasharray:80 430}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}.scan,.packet{opacity:0}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="350" fill="url(#bg)"/>
+ <ellipse cx="956" cy="171" rx="363" ry="310" fill="url(#aura)"/>
+ <g mask="url(#mask)">
+  <rect width="1200" height="350" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M790 -10V34L844 65V110L930 160" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M790 -10V34L844 65V110L930 160" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-0.00s"/>
+   <path d="M1146 -5V20L1068 65V108L991 151" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1146 -5V20L1068 65V108L991 151" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-0.77s"/>
+   <path d="M1240 58L1162 103V151L1050 216" stroke="#60cba1" stroke-width="1.35" opacity=".35"/>
+   <path d="M1208 178L1146 214V260L1098 288V367" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1208 178L1146 214V260L1098 288V367" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-2.31s"/>
+   <path d="M1260 337L1170 285H1128L1040 234" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1260 337L1170 285H1128L1040 234" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-3.08s"/>
+   <path d="M769 373V325L842 283V241L913 200" stroke="#60cba1" stroke-width="1.35" opacity=".35"/>
+   <path d="M590 380L720 305V258L860 177" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M590 380L720 305V258L860 177" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-0.62s"/>
+   <path d="M660 134L732 176H783L880 232" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M660 134L732 176H783L880 232" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-1.39s"/>
+   <path d="M662 -14L747 35V95L872 167" stroke="#60cba1" stroke-width="1.35" opacity=".35"/>
+   <path d="M1190 380L1142 352V322L1006 244" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1190 380L1142 352V322L1006 244" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-2.93s"/>
+   <path d="M904 370V340L953 312V242" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M904 370V340L953 312V242" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-3.70s"/>
+   <path d="M577 0L700 71V100L815 166" stroke="#60cba1" stroke-width="1.35" opacity=".35"/>
+   <path d="M1048 -20V18L959 69V130" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1048 -20V18L959 69V130" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-1.24s"/>
+   <path d="M1215 103L1191 117V151L1125 189" stroke="#60cba1" stroke-width="1.35" opacity=".35"/><path d="M1215 103L1191 117V151L1125 189" class="packet" stroke-width="2.4" stroke="#74ffbf" style="animation-delay:-2.01s"/>
+   <path d="M675 226L709 206H758L842 254" stroke="#60cba1" stroke-width="1.35" opacity=".35"/>
+  </g>
+  <circle cx="790" cy="34" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1146" cy="20" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1162" cy="151" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1146" cy="214" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1170" cy="285" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="769" cy="325" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="720" cy="258" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="732" cy="176" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="747" cy="95" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1142" cy="322" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="904" cy="340" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="700" cy="100" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1048" cy="18" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="1191" cy="151" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+  <circle cx="709" cy="206" r="3.6" fill="#0a2b24" stroke="#55bc94" stroke-width="1.5"/>
+ </g>
+ <g fill="none" stroke="#6bffc1" opacity=".35" stroke-dasharray="4 7">
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="translate(955 218) scale(1.52 1.42)"/>
+  <path d="M842 59V246M1068 59V246M955 0V329"/>
+ </g>
+ <g transform="translate(955 218)"><g class="l2">
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="translate(0 24)" fill="#031714" filter="url(#blur)"/>
+  <path d="M-113 -33 V33 Q-113 39 -102 43 L-11 78 Q0 82 11 78 L102 43 Q113 39 113 33 V-33 L113 -12 V53 Q113 59 102 63 L11 98 Q0 102 -11 98 L-102 63 Q-113 59 -113 53 Z" fill="url(#edge)" stroke="#2b806a" stroke-width="1.1"/>
+  <path d="M-110 40L-9 79Q0 82 9 79L110 40" fill="none" stroke="#a3ffda" stroke-opacity=".55"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" fill="url(#stone)" stroke="#46ad89" stroke-width="1.5"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.925)" fill="none" stroke="#75ffb6" stroke-opacity=".5" stroke-width="1.3"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.83)" fill="none" stroke="#1cffa8" stroke-width="10" filter="url(#light)"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.83)" fill="#0d5c47" stroke="#7effb8" stroke-width="2"/>
+  <g transform="translate(-91 58) skewY(21)" fill="#8effc6">
+   <circle class="led" r="3.1"/><circle cx="11" r="3.1"/><circle cx="22" r="3.1" opacity=".5"/>
+  </g>
+  <path d="M58 71L91 58" stroke="#64e5ad" stroke-linecap="round" stroke-width="3"/>
+</g></g>
+ <g transform="translate(955 165)"><g class="l1">
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="translate(0 24)" fill="#031714" filter="url(#blur)"/>
+  <path d="M-113 -33 V33 Q-113 39 -102 43 L-11 78 Q0 82 11 78 L102 43 Q113 39 113 33 V-33 L113 -12 V53 Q113 59 102 63 L11 98 Q0 102 -11 98 L-102 63 Q-113 59 -113 53 Z" fill="url(#edge)" stroke="#2b806a" stroke-width="1.1"/>
+  <path d="M-110 40L-9 79Q0 82 9 79L110 40" fill="none" stroke="#a3ffda" stroke-opacity=".55"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" fill="url(#stone)" stroke="#46ad89" stroke-width="1.5"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.925)" fill="none" stroke="#75ffb6" stroke-opacity=".5" stroke-width="1.3"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.83)" fill="none" stroke="#1cffa8" stroke-width="10" filter="url(#light)"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.83)" fill="#0d5c47" stroke="#7effb8" stroke-width="2"/>
+  <g transform="translate(-91 58) skewY(21)" fill="#8effc6">
+   <circle class="led" r="3.1"/><circle cx="11" r="3.1"/><circle cx="22" r="3.1" opacity=".5"/>
+  </g>
+  <path d="M58 71L91 58" stroke="#64e5ad" stroke-linecap="round" stroke-width="3"/>
+</g></g>
+ <g transform="translate(955 110)"><g class="l0">
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="translate(0 24)" fill="#031714" filter="url(#blur)"/>
+  <path d="M-113 -33 V33 Q-113 39 -102 43 L-11 78 Q0 82 11 78 L102 43 Q113 39 113 33 V-33 L113 -12 V53 Q113 59 102 63 L11 98 Q0 102 -11 98 L-102 63 Q-113 59 -113 53 Z" fill="url(#glass)" stroke="#76ffb6" stroke-width="1.1"/>
+  <path d="M-110 40L-9 79Q0 82 9 79L110 40" fill="none" stroke="#a3ffda" stroke-opacity=".55"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" fill="url(#mint)" stroke="#caffd9" stroke-width="1.5"/>
+  <path d="M-113 -33 Q-113 -39 -102 -43 L-11 -78 Q0 -82 11 -78 L102 -43 Q113 -39 113 -33 V33 Q113 39 102 43 L11 78 Q0 82 -11 78 L-102 43 Q-113 39 -113 33Z" transform="scale(.925)" fill="none" stroke="#f5ffdd" stroke-opacity=".5" stroke-width="1.3"/>
+  <g transform="matrix(1 0 0 .86 0 1)" fill="#05382d">
+  <path d="M-26 -32H-11V9Q-11 32 -33 32Q-48 32 -55 19L-43 12Q-40 19 -34 19Q-26 19 -26 10Z"/>
+  <path d="M48 -20L37 -13Q32 -21 25 -21C14 -21 13 -12 23 -8L34 -4C62 6 52 32 27 32Q8 32 0 17L12 10Q17 20 27 20C37 20 41 12 31 8L18 3C-6 -6 0 -33 25 -33Q41 -33 48 -20Z"/>
+  </g>
+  <g transform="translate(-91 58) skewY(21)" fill="#094a37">
+   <circle class="led" r="3.1"/><circle cx="11" r="3.1"/><circle cx="22" r="3.1" opacity=".5"/>
+  </g>
+  <path d="M58 71L91 58" stroke="#eaffd6" stroke-linecap="round" stroke-width="3"/>
+</g></g>
+ <g transform="translate(68 0)">
+  <path d="M2 54L12 63L2 72M18 72H31" fill="none" stroke="#80fab4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="51" y="70" class="mono" font-size="21" font-weight="bold" letter-spacing="3.4" fill="#88f7b0">DESENVOLVEDOR BACKEND</text>
+  <text x="-3" y="162" class="sans" font-weight="700" letter-spacing="-4.5" font-size="86" fill="#f4faf6">Vitor Guilherme<tspan fill="#77f5aa">.</tspan></text>
+  <g class="sans" font-size="34" font-weight="bold" letter-spacing="-.9">
+   <text y="219" fill="#83f8ad">Node.js</text>
+   <text x="164" y="219" fill="#d9e6e5">Express</text>
+   <text x="342" y="219" fill="#d9e6e5">APIs REST</text>
+   <path d="M143 194l-10 28M321 194l-10 28" stroke="#427469" stroke-width="3"/>
+  </g>
+  <path d="M0 251H531" stroke="#26443e"/>
+  <path d="M0 251H531" stroke="#70efa4" stroke-width="2" class="scan"/>
+  <g class="mono" font-size="21">
+   <text y="294" fill="#84f7b1" font-weight="bold">GET</text>
+   <text x="55" y="294" fill="#bcd0ce">/servicos?status=pendente</text>
+   <path d="M393 287h23m-7 -7l7 7 -7 7" stroke="#74ae9b" stroke-width="2" fill="none"/>
+   <g class="result"><text x="453" y="294" fill="#80f9af" font-weight="bold">200 OK</text></g>
+  </g>
+ </g>
+</g>
+</svg>
